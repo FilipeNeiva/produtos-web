@@ -1,0 +1,45 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th,
+.table td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table thead {
+  background-color: #f9fafb;
+  color: #6b7280;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.categoryRow {
+  background-color: #eff6ff;
+  color: #1e40af;
+}
+
+.categoryRow th {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.productRow {
+  color: #374151;
+  font-size: 14px;
+}
+
+.productRow:hover {
+  background-color: #f9fafb;
+}
+
+.price {
+  font-weight: 500;
+}
+
+.unavailable {
+  color: #dc2626;
+}
