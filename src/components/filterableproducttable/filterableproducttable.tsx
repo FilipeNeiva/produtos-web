@@ -24,6 +24,8 @@ export function FilterableProductTable({
       <SearchBar
         filterText={filterText}
         inStockOnly={inStockOnly}
+        onFilterTextChange={setFilterText}
+        onInStockOnlyChange={setInStockOnly}
       />
 
       <ProductTable
