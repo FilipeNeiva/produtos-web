@@ -1,7 +1,8 @@
+import { useState } from "react";
 import type { Product } from "../../types/product";
 import { SearchBar } from "../searchbar/searchbar";
 import { ProductTable } from "../producttable/producttable";
-import styles from "./FilterableProductTable.module.css";
+import styles from "./filterableproducttable.module.css";
 
 interface FilterableProductTableProps {
   products: Product[];
@@ -10,6 +11,9 @@ interface FilterableProductTableProps {
 export function FilterableProductTable({
   products,
 }: FilterableProductTableProps) {
+  const [filterText, setFilterText] = useState("");
+  const [inStockOnly, setInStockOnly] = useState(false);
+
   return (
     <main className={styles.container}>
       <header className={styles.header}>
@@ -17,9 +21,16 @@ export function FilterableProductTable({
         <p>Consulte nossos produtos e seus preços.</p>
       </header>
 
-      <SearchBar />
+      <SearchBar
+        filterText={filterText}
+        inStockOnly={inStockOnly}
+      />
 
-      <ProductTable products={products} />
+      <ProductTable
+        products={products}
+        filterText={filterText}
+        inStockOnly={inStockOnly}
+      />
     </main>
   );
 }
